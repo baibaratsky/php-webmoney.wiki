@@ -21,11 +21,11 @@ XML-interfaces supported
 
 XML-interfaces to top-up WMZ and WME
 ------------------------------------
-- [ATM1|ATM1]: preliminary request on the payment possibility
-- [ATM2|ATM2]: payment request
-- [WMC1|WMC1]: preliminary request on the payment possibility (WebMoney.Check)
-- [WMC2|WMC2]: payment request (WebMoney.Check)
-- [WMC3|WMC3]: payments log (WebMoney.Check)
+- [[ATM1|ATM1]]: preliminary request on the payment possibility
+- [[ATM2|ATM2]]: payment request
+- [[WMC1|WMC1]]: preliminary request on the payment possibility (WebMoney.Check)
+- [[WMC2|WMC2]]: payment request (WebMoney.Check)
+- [[WMC3|WMC3]]: payments log (WebMoney.Check)
 
 Megastock interfaces supported
 ------------------------------
