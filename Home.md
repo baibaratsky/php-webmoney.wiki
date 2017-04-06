@@ -17,7 +17,7 @@ XML-interfaces supported
 - [[X19|X19]]: verifying personal information for the owner of a WM identifier
 - [[X21|X21]]: setting trust for merchant payments by SMS
 - [[X22|X22]]: receiving the ticket of prerequest payment form at merchant.webmoney
-- [[X23|X22]]: rejection of received invoices or cancellation of issued invoices
+- [[X23|X23]]: rejection of received invoices or cancellation of issued invoices
 
 XML-interfaces to top-up WMZ and WME
 ------------------------------------
